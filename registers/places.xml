@@ -46,8 +46,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Crete"/>
             </place>
             <place type="S.ANS" xml:id="geo-259627" when="2025-08-01" resp="wvh-schriften">
-                <placeName type="main">Knossos</placeName>
-                <placeName type="sort">Knossos</placeName>
+                <placeName type="main" xml:lang="la">Gnossus</placeName>
+                <placeName type="sort" xml:lang="la">Gnossus</placeName>
+                <placeName type="current" xml:lang="de">Knossos</placeName>
                 <location>
                     <geo>35.29799 25.16304</geo>
                 </location>
@@ -58,8 +59,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Knossos"/>
             </place>
             <place type="S.RUIN" xml:id="geo-12041331" when="2025-08-01" resp="wvh-schriften">
-                <placeName type="main">Sparta (Antike)</placeName>
-                <placeName type="sort">Sparta (Antike)</placeName>
+                <placeName type="main" xml:lang="de">Sparta (Antike)</placeName>
+                <placeName type="sort" xml:lang="de">Sparta (Antike)</placeName>
+                <placeName type="historical" xml:lang="de">Lacedämon</placeName>
                 <location>
                     <geo>37.08209 22.42381</geo>
                 </location>
@@ -106,8 +108,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Imperium_romanum"/>
             </place>
             <place type="P.PPLA" xml:id="geo-3081368" when="2025-07-31" resp="wvh-schriften">
-                <placeName type="main">Wrocław (ehem. Breslau)</placeName>
-                <placeName type="sort">Wrocław (ehem. Breslau)</placeName>
+                <placeName type="main" xml:lang="de">Breslau</placeName>
+                <placeName type="sort" xml:lang="de">Breslau</placeName>
+                <placeName type="current" xml:lang="pl">Wrocław</placeName>
                 <location>
                     <geo>51.1 17.03333</geo>
                 </location>
@@ -206,8 +209,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/France"/>
             </place>
             <place type="P.PPL" xml:id="geo-12503954" when="2025-08-01" resp="wvh-schriften">
-                <placeName type="main">Burgörner-Altdorf</placeName>
-                <placeName type="sort">Burgörner-Altdorf</placeName>
+                <placeName type="main" xml:lang="de">Burgörner</placeName>
+                <placeName type="sort" xml:lang="de">Burgörner</placeName>
+                <placeName type="current" xml:lang="de">Burgörner-Altdorf</placeName>
                 <location>
                     <geo>51.62532 11.51325</geo>
                 </location>
@@ -434,8 +438,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Mount_Olympus"/>
             </place>
             <place xml:id="geo-298885" type="S.ANS">
-                <placeName type="main">Troja</placeName>
-                <placeName type="sort">Troja</placeName>
+                <placeName type="main" xml:lang="de">Troja</placeName>
+                <placeName type="sort" xml:lang="de">Troja</placeName>
+                <placeName type="historical" xml:lang="de">Ilion</placeName>
+                <placeName type="historical" xml:lang="la">Ilium</placeName>
                 <location>
                     <geo>39.95732 26.23909</geo>
                 </location>
@@ -557,8 +563,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
         <note>Die Bezeichnung einer antiken Landschaft an der Westküste Kleinasiens, der heutigen Türkei, die auf den griechischen Stamm der Ionier zurückgeht</note>
      </place>
         <place xml:id="geo-554234" type="P.PPLA">
-                <placeName type="main">Kaliningrad (ehem. Königsberg)</placeName>
-                <placeName type="sort">Kaliningrad (ehem. Königsberg)</placeName>
+                <placeName type="main" xml:lang="de">Königsberg</placeName>
+                <placeName type="sort" xml:lang="de">Königsberg</placeName>
+                <placeName type="current" xml:lang="ru-Latn">Kaliningrad</placeName>
                 <location>
                     <geo>54.70649 20.51095</geo>
                 </location>
@@ -593,8 +600,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Asia"/>
             </place>
             <place type="L.BTL" xml:id="geo-7932565" when="2025-08-01" resp="wvh-schriften">
-                <placeName type="main">Thermopylae</placeName>
-                <placeName type="sort">Thermopylae</placeName>
+                <placeName type="main" xml:lang="de">Thermopylä</placeName>
+                <placeName type="sort" xml:lang="de">Thermopylä</placeName>
+                <placeName type="current" xml:lang="de">Thermopylen</placeName>
                 <location>
                     <geo>38.79594 22.53617</geo>
                 </location>
@@ -798,8 +806,8 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Madrid"/>
             </place>
             <place xml:id="geo-6255150" type="L.CONT">
-                <placeName type="main">South America</placeName>
-                <placeName type="sort">South America</placeName>
+                <placeName type="main" xml:lang="de">Südamerika</placeName>
+                <placeName type="sort" xml:lang="de">Südamerika</placeName>
                 <location>
                     <geo>-14.60485 -57.65625</geo>
                 </location>
@@ -822,8 +830,11 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Rome"/>
             </place>
             <place type="" xml:id="geo-3336903" when="2026-07-05" resp="tei">
-                <placeName type="main">Baskenland</placeName>
-                <placeName type="sort">Euskadi</placeName>
+                <placeName type="main" xml:lang="de">Vaskenland</placeName>
+                <placeName type="sort" xml:lang="de">Vaskenland</placeName>
+                <placeName type="current" xml:lang="de">Baskenland</placeName>
+                <placeName type="current" xml:lang="es">País Vasco</placeName>
+                <placeName type="current" xml:lang="eu">Euskadi</placeName>
                 <location>
                     <geo>43 -2.75</geo>
                 </location>
@@ -834,8 +845,11 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Basque_Country_%28autonomous_community%29"/>
             </place>
             <place type="P.PPL" xml:id="geo-2511619" when="2026-07-05" resp="tei">
-                <placeName type="main">Sagunto</placeName>
-                <placeName type="sort">Sagunto</placeName>
+                <placeName type="main" xml:lang="es">Murviedro</placeName>
+                <placeName type="sort" xml:lang="es">Murviedro</placeName>
+                <placeName type="current" xml:lang="es">Sagunto</placeName>
+                <placeName type="current" xml:lang="de">Sagunt</placeName>
+                <placeName type="historical" xml:lang="la">Saguntum</placeName>
                 <location>
                     <geo>39.68333 -0.26667</geo>
                 </location>
@@ -930,8 +944,11 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Mount_Parnassus"/>
             </place>
             <place xml:id="geo-3104499" type="P.PPLA">
-                <placeName type="main">Gasteiz / Vitoria</placeName>
-                <placeName type="sort">Gasteiz / Vitoria</placeName>
+                <placeName type="main" xml:lang="es">Vitoria</placeName>
+                <placeName type="sort" xml:lang="es">Vitoria</placeName>
+                <placeName type="current" xml:lang="eu">Gasteiz</placeName>
+                <placeName type="historical" xml:lang="la">Victoria</placeName>
+                <placeName type="historical" xml:lang="eu">Bitorea</placeName>
                 <location>
                     <geo>42.84998 -2.67268</geo>
                 </location>
@@ -978,8 +995,8 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Castelli_Romani"/>
             </place>
             <place xml:id="geo-6692632" type="A.ADM1">
-                <placeName type="main">Attica</placeName>
-                <placeName type="sort">Attica</placeName>
+                <placeName type="main" xml:lang="de">Attika</placeName>
+                <placeName type="sort" xml:lang="de">Attika</placeName>
                 <location>
                     <geo>37.92037 23.9035</geo>
                 </location>
@@ -990,8 +1007,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Attica_%28region%29"/>
             </place>
             <place type="P.PPLA2" xml:id="geo-490068" when="2026-07-19" resp="tei">
-                <placeName type="main">Sovetsk</placeName>
-                <placeName type="sort">Sovetsk</placeName>
+                <placeName type="main" xml:lang="de">Tilsit</placeName>
+                <placeName type="sort" xml:lang="de">Tilsit</placeName>
+                <placeName type="current" xml:lang="ru-Latn">Sowetsk</placeName>
                 <location>
                     <geo>55.08392 21.87851</geo>
                 </location>
@@ -1038,8 +1056,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Valencia"/>
             </place>
             <place xml:id="geo-3118233" type="H.STM">
-                <placeName type="main">el Llobregat</placeName>
-                <placeName type="sort">el Llobregat</placeName>
+                <placeName type="main" xml:lang="ca">Llobregat</placeName>
+                <placeName type="sort" xml:lang="ca">Llobregat</placeName>
+                <placeName type="historical" xml:lang="la">Rubricatus</placeName>
                 <location>
                     <geo>41.34537 2.06955</geo>
                 </location>
@@ -1050,8 +1069,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Llobregat"/>
             </place>
             <place xml:id="geo-3125609" type="L.RGN">
-                <placeName type="main">Catalunya</placeName>
-                <placeName type="sort">Catalunya</placeName>
+                <placeName type="main" xml:lang="de">Katalonien</placeName>
+                <placeName type="sort" xml:lang="de">Katalonien</placeName>
+                <placeName type="current" xml:lang="ca">Catalunya</placeName>
                 <location>
                     <geo>42 2</geo>
                 </location>
@@ -1086,8 +1106,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Cadiz"/>
             </place>
             <place xml:id="geo-3176219" type="P.PPLA">
-                <placeName type="main">Genoa</placeName>
-                <placeName type="sort">Genoa</placeName>
+                <placeName type="main" xml:lang="de">Genua</placeName>
+                <placeName type="sort" xml:lang="de">Genua</placeName>
+                <placeName type="current" xml:lang="it">Genova</placeName>
                 <location>
                     <geo>44.40478 8.94439</geo>
                 </location>
@@ -1110,8 +1131,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Badajoz"/>
             </place>
             <place xml:id="geo-3173435" type="P.PPLA">
-                <placeName type="main">Milan</placeName>
-                <placeName type="sort">Milan</placeName>
+                <placeName type="main" xml:lang="de">Mailand</placeName>
+                <placeName type="sort" xml:lang="de">Mailand</placeName>
+                <placeName type="current" xml:lang="it">Milano</placeName>
+                <placeName type="historical" xml:lang="pt">Milam</placeName>
                 <location>
                     <geo>45.46427 9.18951</geo>
                 </location>
@@ -1194,8 +1217,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Pyrenees"/>
             </place>
             <place xml:id="geo-3110571" type="T.PK">
-                <placeName type="main">Sant Jeroni</placeName>
-                <placeName type="sort">Sant Jeroni</placeName>
+                <placeName type="main" xml:lang="es">San Geronimo</placeName>
+                <placeName type="sort" xml:lang="es">San Geronimo</placeName>
+                <placeName type="current" xml:lang="ca">Sant Jeroni</placeName>
                 <location>
                     <geo>41.60524 1.81159</geo>
                 </location>
@@ -1206,8 +1230,8 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Sant_Jeroni_%28el_Bruc%29"/>
             </place>
             <place xml:id="geo-3164670" type="A.PCLI">
-                <placeName type="main">State of the Vatican City</placeName>
-                <placeName type="sort">State of the Vatican City</placeName>
+                <placeName type="main" xml:lang="de">Vatikanstadt</placeName>
+                <placeName type="sort" xml:lang="de">Vatikanstadt</placeName>
                 <location>
                     <geo>41.90225 12.4533</geo>
                 </location>
@@ -1242,8 +1266,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Lemnos"/>
             </place>
             <place xml:id="geo-256930" type="P.PPLA3">
-                <placeName type="main">Mýrina</placeName>
-                <placeName type="sort">Mýrina</placeName>
+                <placeName type="main" xml:lang="de">Myrina</placeName>
+                <placeName type="sort" xml:lang="de">Myrina</placeName>
+                <placeName type="current" xml:lang="el-Latn">Mýrina</placeName>
                 <location>
                     <geo>39.87483 25.06359</geo>
                 </location>
@@ -1338,8 +1363,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Carthage"/>
             </place>
             <place xml:id="geo-3115330" type="H.STM">
-                <placeName type="main">Riu Anoia</placeName>
-                <placeName type="sort">Riu Anoia</placeName>
+                <placeName type="main" xml:lang="es">Noya</placeName>
+                <placeName type="sort" xml:lang="es">Noya</placeName>
+                <placeName type="current" xml:lang="ca">Anoia</placeName>
                 <location>
                     <geo>41.46667 1.93333</geo>
                 </location>
@@ -1350,8 +1376,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Anoia_%28river%29"/>
             </place>
             <place xml:id="geo-3124786" type="P.PPL">
-                <placeName type="main">Collbató</placeName>
-                <placeName type="sort">Collbató</placeName>
+                <placeName type="main" xml:lang="es">Colbaton</placeName>
+                <placeName type="sort" xml:lang="es">Colbaton</placeName>
+                <placeName type="current" xml:lang="ca">Collbató</placeName>
                 <location>
                     <geo>41.57009 1.82712</geo>
                 </location>
@@ -1386,8 +1413,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://undefined"/>
             </place>
             <place xml:id="geo-3007670" type="A.ADM1H">
-                <placeName type="main">Languedoc-Roussillon</placeName>
-                <placeName type="sort">Languedoc-Roussillon</placeName>
+                <placeName type="main" xml:lang="fr">Roussillon</placeName>
+                <placeName type="sort" xml:lang="fr">Roussillon</placeName>
+                <placeName type="historical" xml:lang="fr">Languedoc-Roussillon</placeName>
                 <location>
                     <geo>43.53333 3.23333</geo>
                 </location>
@@ -1434,8 +1462,8 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Iran"/>
             </place>
         <place xml:id="geo-3996063" type="A.PCLI">
-                <placeName type="main">Mexico</placeName>
-                <placeName type="sort">Mexico</placeName>
+                <placeName type="main" xml:lang="de">Mexiko</placeName>
+                <placeName type="sort" xml:lang="de">Mexiko</placeName>
                 <location>
                     <geo>23 -102</geo>
                 </location>
@@ -1482,8 +1510,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Marienberg"/>
             </place>
             <place type="A.ADM1" xml:id="geo-3174618" when="2026-08-04" resp="tei">
-                <placeName type="main">Lombardie</placeName>
-                <placeName type="sort">Lombardia</placeName>
+                <placeName type="main" xml:lang="de">Lombardie</placeName>
+                <placeName type="sort" xml:lang="de">Lombardia</placeName>
+                <placeName type="current" xml:lang="de">Lombardei</placeName>
+                <placeName type="current" xml:lang="it">Lombardia</placeName>
                 <location>
                     <geo>45.66667 9.5</geo>
                 </location>
@@ -1578,8 +1608,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://undefined"/>
             </place>
             <place xml:id="geo-3120935" type="A.ADM2">
-                <placeName type="main">Gipuzkoa</placeName>
-                <placeName type="sort">Gipuzkoa</placeName>
+                <placeName type="main" xml:lang="es">Guipuzcoa</placeName>
+                <placeName type="sort" xml:lang="es">Guipuzcoa</placeName>
+                <placeName type="current" xml:lang="eu">Gipuzkoa</placeName>
+                <placeName type="current" xml:lang="es">Guipúzcoa</placeName>
                 <location>
                     <geo>43.16667 -2.16667</geo>
                 </location>
@@ -1590,8 +1622,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Gipuzkoa"/>
             </place>
             <place xml:id="geo-3130717" type="A.ADM2">
-                <placeName type="main">Araba / Álava</placeName>
-                <placeName type="sort">Araba / Álava</placeName>
+                <placeName type="main" xml:lang="es">Alava</placeName>
+                <placeName type="sort" xml:lang="es">Alava</placeName>
+                <placeName type="current" xml:lang="eu">Araba</placeName>
+                <placeName type="current" xml:lang="es">Álava</placeName>
                 <location>
                     <geo>42.83333 -2.75</geo>
                 </location>
@@ -1626,8 +1660,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Logro%C3%B1o"/>
             </place>
             <place xml:id="geo-3104469" type="A.ADM2">
-                <placeName type="main">Bizkaia</placeName>
-                <placeName type="sort">Bizkaia</placeName>
+                <placeName type="main" xml:lang="de">Biscaya</placeName>
+                <placeName type="sort" xml:lang="de">Biscaya</placeName>
+                <placeName type="current" xml:lang="es">Vizcaya</placeName>
+                <placeName type="current" xml:lang="eu">Bizkaia</placeName>
                 <location>
                     <geo>43.25 -2.91667</geo>
                 </location>
@@ -1674,8 +1710,11 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://undefined"/>
             </place>
             <place xml:id="geo-3121881" type="P.PPLA3">
-                <placeName type="main">Hondarribia</placeName>
-                <placeName type="sort">Hondarribia</placeName>
+                <placeName type="main" xml:lang="es">Fuenterrabía</placeName>
+                <placeName type="sort" xml:lang="es">Fuenterrabía</placeName>
+                <placeName type="current" xml:lang="eu">Hondarribia</placeName>
+                <placeName type="historical" xml:lang="eu">Ondarribia</placeName>
+                <placeName type="historical" xml:lang="eu">Undarribia</placeName>
                 <location>
                     <geo>43.36859 -1.79622</geo>
                 </location>
@@ -1686,8 +1725,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Hondarribia"/>
             </place>
             <place xml:id="geo-3110044" type="P.PPLA2">
-                <placeName type="main">Donostia / San Sebastián</placeName>
-                <placeName type="sort">Donostia / San Sebastián</placeName>
+                <placeName type="main" xml:lang="es">San Sebastian</placeName>
+                <placeName type="sort" xml:lang="es">San Sebastian</placeName>
+                <placeName type="current" xml:lang="es">San Sebastián</placeName>
+                <placeName type="current" xml:lang="eu">Donostia</placeName>
                 <location>
                     <geo>43.31283 -1.97499</geo>
                 </location>
@@ -1698,8 +1739,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://undefined"/>
             </place>
             <place xml:id="geo-3114700" type="P.PPL">
-                <placeName type="main">Oiartzun</placeName>
-                <placeName type="sort">Oiartzun</placeName>
+                <placeName type="main" xml:lang="es">Oyarzun</placeName>
+                <placeName type="sort" xml:lang="es">Oyarzun</placeName>
+                <placeName type="current" xml:lang="eu">Oiartzun</placeName>
                 <location>
                     <geo>43.29828 -1.86129</geo>
                 </location>
@@ -1710,8 +1752,8 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://undefined"/>
             </place>
             <place type="H.STM" xml:id="geo-3123754" when="2026-08-25" resp="tei">
-                <placeName type="main">Ebro Fluss</placeName>
-                <placeName type="sort">Ebro River</placeName>
+                <placeName type="main" xml:lang="de">Ebro</placeName>
+                <placeName type="sort" xml:lang="de">Ebro</placeName>
                 <location>
                     <geo>40.73024 0.86985</geo>
                 </location>
@@ -1794,8 +1836,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Garonne"/>
             </place>
             <place xml:id="geo-3128045" type="H.STM">
-                <placeName type="main">Bidasoa</placeName>
-                <placeName type="sort">Bidasoa</placeName>
+                <placeName type="main" xml:lang="de">Bidassoa</placeName>
+                <placeName type="sort" xml:lang="de">Bidassoa</placeName>
+                <placeName type="current" xml:lang="es">Bidasoa</placeName>
                 <location>
                     <geo>43.36656 -1.78768</geo>
                 </location>
@@ -1806,8 +1849,8 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Bidasoa"/>
             </place>
             <place xml:id="geo-1115007" type="H.STM">
-                <placeName type="main">Indus River</placeName>
-                <placeName type="sort">Indus River</placeName>
+                <placeName type="main" xml:lang="de">Indus</placeName>
+                <placeName type="sort" xml:lang="de">Indus</placeName>
                 <location>
                     <geo>23.99247 67.43444</geo>
                 </location>
@@ -1830,8 +1873,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Asturias"/>
             </place>
             <place xml:id="geo-3116503" type="P.PPL">
-                <placeName type="main">Arrasate / Mondragón</placeName>
-                <placeName type="sort">Arrasate / Mondragón</placeName>
+                <placeName type="main" xml:lang="es">Mondragon</placeName>
+                <placeName type="sort" xml:lang="es">Mondragon</placeName>
+                <placeName type="current" xml:lang="es">Mondragón</placeName>
+                <placeName type="current" xml:lang="eu">Arrasate</placeName>
                 <location>
                     <geo>43.06441 -2.48977</geo>
                 </location>
@@ -1854,8 +1899,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Zadorra"/>
             </place>
             <place xml:id="geo-3111017" type="P.PPLA3">
-                <placeName type="main">Leintz-Gatzaga</placeName>
-                <placeName type="sort">Leintz-Gatzaga</placeName>
+                <placeName type="main" xml:lang="es">Salinas</placeName>
+                <placeName type="sort" xml:lang="es">Salinas</placeName>
+                <placeName type="current" xml:lang="es">Salinas de Léniz</placeName>
+                <placeName type="current" xml:lang="eu">Leintz-Gatzaga</placeName>
                 <location>
                     <geo>42.98684 -2.56851</geo>
                 </location>
@@ -1878,8 +1925,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Aquitaine"/>
             </place>
             <place xml:id="geo-3120304" type="P.PPLA3">
-                <placeName type="main">Irun</placeName>
-                <placeName type="sort">Irun</placeName>
+                <placeName type="main" xml:lang="es">Irún</placeName>
+                <placeName type="sort" xml:lang="es">Irún</placeName>
+                <placeName type="current" xml:lang="eu">Irun</placeName>
                 <location>
                     <geo>43.33904 -1.78938</geo>
                 </location>
@@ -1890,8 +1938,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Irun"/>
             </place>
             <place xml:id="geo-3112011" type="P.PPLA3">
-                <placeName type="main">Errenteria</placeName>
-                <placeName type="sort">Errenteria</placeName>
+                <placeName type="main" xml:lang="es">Rentería</placeName>
+                <placeName type="sort" xml:lang="es">Rentería</placeName>
+                <placeName type="current" xml:lang="eu">Errenteria</placeName>
                 <location>
                     <geo>43.31195 -1.90234</geo>
                 </location>
@@ -1926,8 +1975,10 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://en.wikipedia.org/wiki/Gascony"/>
             </place>
             <place xml:id="geo-3034723" type="L.RGN">
-                <placeName type="main">Pays Basque</placeName>
-                <placeName type="sort">Pays Basque</placeName>
+                <placeName type="main" xml:lang="de">Französisches Vaskenland</placeName>
+                <placeName type="sort" xml:lang="de">Französisches Vaskenland</placeName>
+                <placeName type="current" xml:lang="de">Französisches Baskenland</placeName>
+                <placeName type="current" xml:lang="fr">Pays basque</placeName>
                 <location>
                     <geo>43.25 -1</geo>
                 </location>
@@ -1938,8 +1989,9 @@ schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <ptr type="info" target="https://undefined"/>
             </place>
             <place xml:id="geo-3336899" type="A.ADM1">
-                <placeName type="main">Aragon</placeName>
-                <placeName type="sort">Aragon</placeName>
+                <placeName type="main" xml:lang="de">Aragonien</placeName>
+                <placeName type="sort" xml:lang="de">Aragonien</placeName>
+                <placeName type="current" xml:lang="es">Aragón</placeName>
                 <location>
                     <geo>41.5 -0.66667</geo>
                 </location>

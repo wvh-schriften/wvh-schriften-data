@@ -18,6 +18,7 @@
             <person xml:id="gnd-118594893">
                 <persName type="main">Platon</persName>
                 <persName type="sort">Platon</persName>
+                <persName type="variant">Plato</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0427"/>
@@ -44,6 +45,7 @@
             <person xml:id="gnd-118530585">
                 <persName type="main">Epikur</persName>
                 <persName type="sort">Epikur</persName>
+                <persName type="variant">Epicur</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0341"/>
@@ -57,6 +59,7 @@
             <person xml:id="gnd-118575236">
                 <persName type="main">Lucretius Carus, Titus</persName>
                 <persName type="sort">Lucretius Carus, Titus</persName>
+                <persName type="alternative">Lukrez</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0094"/>
@@ -171,6 +174,7 @@
             <person xml:id="gnd-100335993" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Serres, Jean de</persName>
                 <persName type="sort">Serres, Jean de</persName>
+                <persName type="alternative">Serranus</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1540"/>
@@ -188,15 +192,17 @@
             <person xml:id="gnd-118550292">
                 <persName type="main">Hesiod</persName>
                 <persName type="sort">Hesiod</persName>
+                <persName type="variant">Hesiodus</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griechischer Epiker. Verfasser der <title>Theogonie</title> und
                         <title>Werke und Tage</title>, die wichtige Einblicke in die griechische
                     Mythologie und Landwirtschaft geben</note>
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
             </person>
-            <person xml:id="gnd-118641190" when="2025-08-01" resp="wvh-schriften">
-                <persName type="main">Mose, Biblische Person</persName>
-                <persName type="sort">Mose, Biblische Person</persName>
+            <person role="biblical" xml:id="gnd-118641190" when="2025-08-01" resp="wvh-schriften">
+                <persName type="main">Mose</persName>
+                <persName type="sort">Mose</persName>
+                <persName type="variant">Moses</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Zentralfigur im Pentateuch, Anführer der Israeliten beim Auszug aus
                     Ägypten und Gesetzgeber</note>
@@ -237,6 +243,7 @@
             <person xml:id="gnd-118583158">
                 <persName type="main">Muḥammad</persName>
                 <persName type="sort">Muḥammad</persName>
+                <persName type="alternative">Mahomet</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="0570"/>
@@ -248,7 +255,7 @@
                 <occupation ref="https://d-nb.info/gnd/4175942-4">Prophet</occupation>
                 <occupation ref="https://d-nb.info/gnd/4177745-1">Religionsstifter</occupation>
             </person>
-            <person xml:id="gnd-119073293">
+            <person role="mythological" xml:id="gnd-119073293">
                 <persName type="main">Egeria</persName>
                 <persName type="sort">Egeria</persName>
                 <gender value="F">female</gender>
@@ -340,6 +347,7 @@
             <person xml:id="gnd-118540238" when="2025-07-31" resp="wvh-schriften">
                 <persName type="main">Goethe, Johann Wolfgang von</persName>
                 <persName type="sort">Goethe, Johann Wolfgang von</persName>
+                <persName type="variant">Göthe, Johann Wolfgang von</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1749-08-28"/>
@@ -526,15 +534,17 @@
                 <occupation ref="https://d-nb.info/gnd/4025098-2">Historiker</occupation>
                 <occupation ref="https://d-nb.info/gnd/4160419-2">Hofrat</occupation>
             </person>
-            <person xml:id="gnd-118530941">
-                <persName type="main">Eros, Gott</persName>
-                <persName type="sort">Eros, Gott</persName>
+            <person role="mythological" xml:id="gnd-118530941">
+                <persName type="main">Eros</persName>
+                <persName type="sort">Eros</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griechischer Gott der Liebe</note>
             </person>
             <person xml:id="gnd-118626574">
                 <persName type="main">Vergilius Maro, Publius</persName>
                 <persName type="sort">Vergilius Maro, Publius</persName>
+                <persName type="variant">Vergil</persName>
+                <persName type="variant">Virgil</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0070"/>
@@ -547,20 +557,21 @@
                 <note type="bio">Augusteischer antiker Dichter aus dem Kreis des Maecenas</note>
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
             </person>
-            <person xml:id="gnd-11850083X">
+            <person role="mythological" xml:id="gnd-11850083X">
                 <persName type="main">Äneas</persName>
                 <persName type="sort">Äneas</persName>
+                <persName type="variant">Aeneas</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Gestalt d. griech.-röm. Mythologie</note>
             </person>
-            <person xml:id="gnd-135589746">
+            <person role="mythological" xml:id="gnd-135589746">
                 <persName type="main">Anchises</persName>
                 <persName type="sort">Anchises</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Sagengestalt der griech.-röm. Mythologie</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-1143256182">
+            <person role="mythological" xml:id="gnd-1143256182">
                 <persName type="main">Ascanius</persName>
                 <persName type="sort">Ascanius</persName>
                 <gender value="M">male</gender>
@@ -662,6 +673,7 @@
             <person xml:id="gnd-118720961">
                 <persName type="main">Karl Theodor, Mainz, Erzbischof</persName>
                 <persName type="sort">Karl Theodor, Mainz, Erzbischof</persName>
+                <persName type="alternative">Dalberg, Karl Theodor von</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1744-02-08"/>
@@ -702,6 +714,7 @@
             <person xml:id="gnd-118553569">
                 <persName type="main">Horatius Flaccus, Quintus</persName>
                 <persName type="sort">Horatius Flaccus, Quintus</persName>
+                <persName type="variant">Horaz</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0065"/>
@@ -738,15 +751,16 @@
             <person xml:id="gnd-11855333X" when="2026-08-25" resp="tei">
                 <persName type="main">Homer</persName>
                 <persName type="sort">Homer</persName>
+                <persName type="variant">Homère</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griechischer Epiker, mythischer Author der <title>Ilias</title> und
                         <title>Odyssee</title>
                 </note>
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
             </person>
-            <person xml:id="person-000002" when="2026-08-25" resp="tei">
-                <persName type="main">Ossian (fiktiver Gestalt)</persName>
-                <persName type="sort">4222107-9</persName>
+            <person role="literary" xml:id="person-000002" when="2026-08-25" resp="tei">
+                <persName type="main">Ossian</persName>
+                <persName type="sort">Ossian</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date/>
@@ -762,6 +776,7 @@
             <person xml:id="gnd-118626175">
                 <persName type="main">Varnhagen, Rahel</persName>
                 <persName type="sort">Varnhagen, Rahel</persName>
+                <persName type="alternative">Rahel</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1771-05-19"/>
@@ -818,6 +833,7 @@
             <person xml:id="gnd-119114119">
                 <persName type="main">Saumaise, Claude</persName>
                 <persName type="sort">Saumaise, Claude</persName>
+                <persName type="alternative">Salmasius</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1596-04-15"/>
@@ -849,6 +865,7 @@
             <person xml:id="gnd-118633600">
                 <persName type="main">Winckelmann, Johann Joachim</persName>
                 <persName type="sort">Winckelmann, Johann Joachim</persName>
+                <persName type="variant">Winkelman, Johann Joachim</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1717-12-09"/>
@@ -889,6 +906,7 @@
             <person xml:id="gnd-118590669">
                 <persName type="main">Otfrid, von Weißenburg</persName>
                 <persName type="sort">Otfrid, von Weißenburg</persName>
+                <persName type="variant">Otfried von Weißenburg</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="0790"/>
@@ -1057,6 +1075,7 @@
             <person xml:id="gnd-118627910">
                 <persName type="main">Voß, Johann Heinrich</persName>
                 <persName type="sort">Voß, Johann Heinrich</persName>
+                <persName type="variant">Voss, Johann Heinrich</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1751-02-20"/>
@@ -1092,6 +1111,7 @@
             <person xml:id="gnd-118679627">
                 <persName type="main">Diodor, Siculus</persName>
                 <persName type="sort">Diodor, Siculus</persName>
+                <persName type="variant">Diodor von Sicilien</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Bibliotheca historica; Griechischer Historiker z.Zt. Caesars und zu
                     Beginn der Ära des Augustus</note>
@@ -1160,6 +1180,7 @@
             <person xml:id="gnd-116519770">
                 <persName type="main">Brinckmann, Carl Gustav von</persName>
                 <persName type="sort">Brinckmann, Carl Gustav von</persName>
+                <persName type="variant">Brinkmann, Carl Gustav von</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1764-02-25"/>
@@ -1239,6 +1260,7 @@
             <person xml:id="gnd-118771272" when="2025-07-31" resp="wvh-schriften">
                 <persName type="main">Wolzogen, Karoline von</persName>
                 <persName type="sort">Wolzogen, Karoline von</persName>
+                <persName type="variant">Wolzogen, Caroline von</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1763-02-03"/>
@@ -1277,6 +1299,7 @@
             <person xml:id="gnd-118554719">
                 <persName type="main">Humboldt, Caroline von</persName>
                 <persName type="sort">Humboldt, Caroline von</persName>
+                <persName type="variant">Humboldt, Karoline von</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1766-02-23"/>
@@ -1462,6 +1485,7 @@
             <person xml:id="gnd-118523708">
                 <persName type="main">Alighieri, Dante</persName>
                 <persName type="sort">Alighieri, Dante</persName>
+                <persName type="alternative">Dante</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1265-05-12"/>
@@ -1480,6 +1504,7 @@
             <person xml:id="gnd-118615688">
                 <persName type="main">Sophocles</persName>
                 <persName type="sort">Sophocles</persName>
+                <persName type="variant">Sophokles</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griech. Dichter, der v.a. Tragödien, daneben aber auch Elegien und
                     Paeane schrieb</note>
@@ -1498,6 +1523,8 @@
             <person xml:id="gnd-118500856">
                 <persName type="main">Aischylos</persName>
                 <persName type="sort">Aischylos</persName>
+                <persName type="variant">Aeschylus</persName>
+                <persName type="variant">Aeschylos</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0525"/>
@@ -1514,6 +1541,7 @@
             <person xml:id="gnd-118622277">
                 <persName type="main">Thomson, James</persName>
                 <persName type="sort">Thomson, James</persName>
+                <persName type="variant">Thompson, James</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1700-09-11"/>
@@ -1564,6 +1592,8 @@
             <person xml:id="gnd-118503952">
                 <persName type="main">Ariosto, Ludovico</persName>
                 <persName type="sort">Ariosto, Ludovico</persName>
+                <persName type="variant">Ariost</persName>
+                <persName type="variant">Arioste</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1474-09-08"/>
@@ -1578,9 +1608,9 @@
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                 <occupation ref="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
             </person>
-            <person xml:id="person-000006" when="2025-07-31" resp="wvh-schriften">
-                <persName type="main">Dione (Mythologie)</persName>
-                <persName type="sort"/>
+            <person role="mythological" xml:id="person-000006" when="2025-07-31" resp="wvh-schriften">
+                <persName type="main">Dione</persName>
+                <persName type="sort">Dione</persName>
                 <gender value="F"/>
                 <birth>
                     <date/>
@@ -1594,15 +1624,15 @@
                     der Aphrodite in frühen Mythen genannt. Ihr Name wird manchmal mit dem
                     weiblichen Gegenstück zu Zeus in Verbindung gebracht.</note>
             </person>
-            <person xml:id="gnd-11876800X">
-                <persName type="main">Venus, Göttin</persName>
-                <persName type="sort">Venus, Göttin</persName>
+            <person role="mythological" xml:id="gnd-11876800X">
+                <persName type="main">Venus</persName>
+                <persName type="sort">Venus</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Römische Göttin der Liebe, Schönheit und Fruchtbarkeit, oft mit der
                     griechischen Aphrodite gleichgesetzt. Schutzgöttin Roms, insbesondere in der
                     Gestalt der Venus Genetrix</note>
             </person>
-            <person xml:id="gnd-118800574">
+            <person role="mythological" xml:id="gnd-118800574">
                 <persName type="main">Juno</persName>
                 <persName type="sort">Juno</persName>
                 <gender value="F">female</gender>
@@ -1611,75 +1641,84 @@
                     griechischen Hera</note>
                 <occupation ref="https://d-nb.info/gnd/4021474-6">Göttin</occupation>
             </person>
-            <person xml:id="gnd-118772635">
-                <persName type="main">Zeus, Gott</persName>
-                <persName type="sort">Zeus, Gott</persName>
+            <person role="mythological" xml:id="gnd-118772635">
+                <persName type="main">Zeus</persName>
+                <persName type="sort">Zeus</persName>
+                <persName type="variant">Zevs</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Oberster Gott der griechischen Mythologie, Herrscher des Olymps und
                     Gott des Himmels, des Blitzes und des Donners</note>
                 <occupation ref="https://d-nb.info/gnd/4021662-7">Gott</occupation>
             </person>
-            <person xml:id="gnd-118558897">
-                <persName type="main">Jupiter, Gott</persName>
-                <persName type="sort">Jupiter, Gott</persName>
+            <person role="mythological" xml:id="gnd-118558897">
+                <persName type="main">Jupiter</persName>
+                <persName type="sort">Jupiter</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Oberster Gott des römischen Pantheons, Gott des Himmels und des
                     Donners. Entspricht Zeus in der griechischen Mythologie und war Schutzherr des
                     römischen Staates und seiner Gesetze</note>
             </person>
-            <person xml:id="gnd-1189463628">
+            <person role="mythological" xml:id="gnd-1189463628">
                 <persName type="main">Pallas</persName>
                 <persName type="sort">Pallas</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Kriegerin, Figur aus der griechischen Mythologie</note>
             </person>
-            <person xml:id="gnd-118649809">
-                <persName type="main">Aphrodite, Göttin</persName>
-                <persName type="sort">Aphrodite, Göttin</persName>
+            <person role="mythological" xml:id="gnd-118649809">
+                <persName type="main">Aphrodite</persName>
+                <persName type="sort">Aphrodite</persName>
+                <persName type="alternative">Cythere</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Griech. Göttin d. Liebe u. Schönheit</note>
             </person>
-            <person xml:id="gnd-118678132">
-                <persName type="main">Diana, Göttin</persName>
-                <persName type="sort">Diana, Göttin</persName>
+            <person role="mythological" xml:id="gnd-118678132">
+                <persName type="main">Diana</persName>
+                <persName type="sort">Diana</persName>
+                <persName type="variant">Diane</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Röm Göttin der Jagd, des Mondes und der Wildnis. Sie wurde oft als
                     keusche Göttin dargestellt und war eine der wichtigsten Gottheiten der römischen
                     Religion</note>
             </person>
-            <person xml:id="gnd-118986155">
+            <person role="mythological" xml:id="gnd-118986155">
                 <persName type="main">Minerva</persName>
                 <persName type="sort">Minerva</persName>
+                <persName type="variant">Minerve</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Römische Göttin der Weisheit, der strategischen Kriegsführung und
                     der Künste, oft mit der griechischen Athena gleichgesetzt. Eine der
                     Hauptgottheiten der römischen Religion und Schutzpatronin Roms</note>
                 <occupation ref="https://d-nb.info/gnd/4021474-6">Göttin</occupation>
             </person>
-            <person xml:id="gnd-118651439">
+            <person role="mythological" xml:id="gnd-118651439">
                 <persName type="main">Bacchus</persName>
                 <persName type="sort">Bacchus</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Röm. Gott d. Weines u. d. Fruchtbarkeit</note>
                 <occupation ref="https://d-nb.info/gnd/4021662-7">Gott</occupation>
             </person>
-            <person xml:id="gnd-118639552">
+            <person role="mythological" xml:id="gnd-118639552">
                 <persName type="main">Herakles</persName>
                 <persName type="sort">Herakles</persName>
+                <persName type="variant">Hercules</persName>
+                <persName type="variant">Herkules</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Held der griech. Mythologie</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-119353008">
+            <person role="mythological" xml:id="gnd-119353008">
                 <persName type="main">Hebe</persName>
                 <persName type="sort">Hebe</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Griech. Göttin der Jugend</note>
                 <occupation ref="https://d-nb.info/gnd/4021474-6">Göttin</occupation>
             </person>
-            <person xml:id="gnd-118503642">
-                <persName type="main">Apoll, Gott</persName>
-                <persName type="sort">Apoll, Gott</persName>
+            <person role="mythological" xml:id="gnd-118503642">
+                <persName type="main">Apoll</persName>
+                <persName type="sort">Apoll</persName>
+                <persName type="alternative">Phöbus</persName>
+                <persName type="variant">Apollo</persName>
+                <persName type="variant">Apollon</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griech. Gott d. Mantik u. d. Künste; Gott der Schönen Künste, v.a.
                     der Musik, und der Wissenschaften, v.a. der Medizin, Zwillingsbruder der Göttin
@@ -1690,6 +1729,8 @@
             <person xml:id="gnd-118532855" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Ficinus, Marsilius</persName>
                 <persName type="sort">Ficinus, Marsilius</persName>
+                <persName type="variant">Ficino, Marsilio</persName>
+                <persName type="variant">Ficin</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1433-10-19"/>
@@ -1887,6 +1928,7 @@
             <person xml:id="person-000007" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Aristodemos (Philosoph)</persName>
                 <persName type="sort"/>
+                <persName type="variant">Aristodem</persName>
                 <gender value="M"/>
                 <birth>
                     <date/>
@@ -1910,6 +1952,7 @@
             <person xml:id="gnd-118741438">
                 <persName type="main">Polyclitus, Argivus</persName>
                 <persName type="sort">Polyclitus, Argivus</persName>
+                <persName type="variant">Polyklit</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griech. Bronzebildhauer; Verf. einer (verlorenen) Schrift
                     "Kanon"</note>
@@ -1924,13 +1967,15 @@
             <person xml:id="gnd-102393273" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Euthydemus, Atheniensis</persName>
                 <persName type="sort">Euthydemus, Atheniensis</persName>
+                <persName type="variant">Euthydem</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griechischer Philosoph, möglicherweise Schüler von Sokrates.
                 </note>
             </person>
-            <person xml:id="person-000008" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000008" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Megillos</persName>
                 <persName type="sort">Megillos</persName>
+                <persName type="variant">Megill</persName>
                 <gender value="M"/>
                 <birth>
                     <date/>
@@ -1943,9 +1988,10 @@
                 <note type="bio">Eine vielleicht von frei erfundene Figur. Im Dialog ist er ein
                     angesehener Bürger von Sparta. </note>
             </person>
-            <person xml:id="person-000009" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000009" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Kleinias</persName>
                 <persName type="sort">Kleinias</persName>
+                <persName type="variant">Klinias</persName>
                 <gender value="M"/>
                 <birth>
                     <date/>
@@ -1958,7 +2004,7 @@
                 <note type="bio">Eine vielleicht von Platon frei erfundene Figur. Im Dialog ist er
                     ein angesehener Bürger von Knossos. </note>
             </person>
-            <person xml:id="person-000010" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000010" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Der Athener</persName>
                 <persName type="sort">D.A.</persName>
                 <gender value="M"/>
@@ -2009,9 +2055,10 @@
                 <occupation ref="https://d-nb.info/gnd/4012401-0">Diplomat</occupation>
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
             </person>
-            <person xml:id="person-000013" when="2025-08-01" resp="wvh-schriften">
-                <persName type="main">Inti/ Tayta Inti (Gottheit)</persName>
+            <person role="mythological" xml:id="person-000013" when="2025-08-01" resp="wvh-schriften">
+                <persName type="main">Inti</persName>
                 <persName type="sort">Inti</persName>
+                <persName type="variant">Tayta Inti</persName>
                 <gender value="M"/>
                 <birth>
                     <date/>
@@ -2024,15 +2071,16 @@
                 <note type="bio">Sonnengott der Inka. Der herrschende Inka wurde als Inkarnation von
                     Inti betrachtet</note>
             </person>
-            <person xml:id="gnd-119315238" when="2025-08-01" resp="wvh-schriften">
-                <persName type="main">Diomedes, Argos, König, Fiktive Gestalt</persName>
-                <persName type="sort">Diomedes, Argos, König, Fiktive Gestalt</persName>
+            <person role="mythological" xml:id="gnd-119315238" when="2025-08-01" resp="wvh-schriften">
+                <persName type="main">Diomedes, Argos, König</persName>
+                <persName type="sort">Diomedes, Argos, König</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Held der griech. Mythologie, zeitweise als Gott verehrt</note>
             </person>
             <person xml:id="gnd-11882158X">
                 <persName type="main">Longinus</persName>
                 <persName type="sort">Longinus</persName>
+                <persName type="variant">Longin</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Angeblicher Verf. der Schrift "De sublimitate"; nicht identisch mit
                     Longinus, Cassius und Dionysius &lt;Halicarnassensis&gt;; Notname nach PAN
@@ -2041,7 +2089,7 @@
                     (fehlt in PAN!) versehen. Von "PAN" wurde in der PND entsprechend
                     korrigiert</note>
             </person>
-            <person xml:id="gnd-118736558">
+            <person role="mythological" xml:id="gnd-118736558">
                 <persName type="main">Orestes</persName>
                 <persName type="sort">Orestes</persName>
                 <gender value="M">male</gender>
@@ -2051,6 +2099,7 @@
             <person xml:id="person-000014" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Hegelochos</persName>
                 <persName type="sort">Hegelochus</persName>
+                <persName type="variant">Hegelochus</persName>
                 <gender value="M"/>
                 <birth>
                     <date/>
@@ -2112,36 +2161,39 @@
                     geworden</note>
                 <occupation ref="https://d-nb.info/gnd/4199241-6">Klassischer Philologe</occupation>
             </person>
-            <person xml:id="gnd-118589385">
-                <persName type="main">Odysseus, Fiktive Gestalt</persName>
-                <persName type="sort">Odysseus, Fiktive Gestalt</persName>
+            <person role="mythological" xml:id="gnd-118589385">
+                <persName type="main">Odysseus</persName>
+                <persName type="sort">Odysseus</persName>
+                <persName type="alternative">Ulyss</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Held d. griech. Mythologie</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-118557092">
+            <person role="mythological" xml:id="gnd-118557092">
                 <persName type="main">Jason</persName>
                 <persName type="sort">Jason</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Held d. griech. Mythol., Gemahl d. Medea</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-118501194" when="2025-10-02" resp="wvh-schriften">
+            <person role="mythological" xml:id="gnd-118501194" when="2025-10-02" resp="wvh-schriften">
                 <persName type="main">Ajax, der Telamonier</persName>
                 <persName type="sort">Ajax, der Telamonier</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griech. Sagenheld im Trojanischen Krieg</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-118500384">
+            <person role="mythological" xml:id="gnd-118500384">
                 <persName type="main">Achill</persName>
                 <persName type="sort">Achill</persName>
+                <persName type="variant">Achille</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Held d. griech. Mythologie</note>
             </person>
-            <person xml:id="gnd-118702335">
+            <person role="mythological" xml:id="gnd-118702335">
                 <persName type="main">Chariten</persName>
                 <persName type="sort">Chariten</persName>
+                <persName type="variant">Charitinnen</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Die drei Grazien der griechischen Mythologie: Aglaia, Euphrosyne
                     und Thalia. Göttinnen der Anmut, Schönheit und Lebensfreude, oft in Begleitung
@@ -2151,6 +2203,7 @@
             <person xml:id="person-000015" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Theoxenos</persName>
                 <persName type="sort">Theoxenos</persName>
+                <persName type="variant">Theoxenus</persName>
                 <gender value="M"/>
                 <birth>
                     <date/>
@@ -2164,7 +2217,7 @@
                     von Bewunderung oder Liebe erwähnt wird. Seine historische Existenz ist
                     ungewiss</note>
             </person>
-            <person xml:id="person-000016" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000016" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Woldemar (Jacobis Woldemar)</persName>
                 <persName type="sort">Woldemar</persName>
                 <gender value="M"/>
@@ -2180,7 +2233,7 @@
                     Biederthals. Ein junger Mann, der mit den Themen Liebe, Leidenschaft und
                     philosophische Fragen konfrontiert wird</note>
             </person>
-            <person xml:id="person-000017" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000017" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Biderthal (Jacobis Woldemar)</persName>
                 <persName type="sort">Biderthal</persName>
                 <gender value="M"/>
@@ -2197,7 +2250,7 @@
                     Diskussionen auf und dient möglicherweise als Kontrast zu Woldemars
                     Ansichten</note>
             </person>
-            <person xml:id="person-000018" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000018" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Hornich, Henriette (Jacobis Woldemar)</persName>
                 <persName type="sort">Henriette Hornich</persName>
                 <gender value="F"/>
@@ -2213,7 +2266,7 @@
                     mit der Woldemar eine komplexe Beziehung hat. Sie symbolisiert für ihn die
                     unglückliche Liebe</note>
             </person>
-            <person xml:id="person-000019" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000019" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Allwina (Jacobis Woldemar)</persName>
                 <persName type="sort">Allwina</persName>
                 <gender value="F"/>
@@ -2229,7 +2282,7 @@
                     Henriette, die eine tiefere philosophische Diskussion mit ihm führt und eine
                     Rolle in seiner emotionalen Entwicklung spielt</note>
             </person>
-            <person xml:id="person-000020" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000020" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Hornich, Eberhard (Jacobis Woldemar)</persName>
                 <persName type="sort">Eberhard Hornich</persName>
                 <gender value="M"/>
@@ -2265,7 +2318,7 @@
                 <occupation ref="https://d-nb.info/gnd/4015471-3">Erzbischof</occupation>
                 <occupation ref="https://d-nb.info/gnd/4044300-0">Pädagoge</occupation>
             </person>
-            <person xml:id="person-000021" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000021" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Dorenburg, Carl (Jacobis Woldemar)</persName>
                 <persName type="sort">Dorenburg, Carl (Jacobis Woldemar)</persName>
                 <gender value="M"/>
@@ -2317,7 +2370,7 @@
                 <note type="bio">Spartanischer König, bekannt für seine militärischen Reformen und
                     Versuche, Sparta aus seiner politischen Krise zu retten</note>
             </person>
-            <person xml:id="person-000023" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000023" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Lillien, Agnes von (Agnes von Lilien)</persName>
                 <persName type="sort">Agnes von Lillien</persName>
                 <gender value="F"/>
@@ -2332,7 +2385,7 @@
                 <note type="bio">Fiktive Hauptfigur in <title>Agnes von Lilien</title>. Sie
                     verkörpert Empfindsamkeit und moralisches Ideal</note>
             </person>
-            <person xml:id="person-000024" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000024" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Alban (Agnes von Lilien)</persName>
                 <persName type="sort">Alban (Agnes von Lilien)</persName>
                 <gender value="M"/>
@@ -2347,7 +2400,7 @@
                 <note type="bio">Fiktive Figur in <title>Agnes von Lilien</title>. Er verkörpert
                     Pflichtgefühl und sittliche Integrität, Kontrastfigur zu Julius</note>
             </person>
-            <person xml:id="person-000025" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000025" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Julius (Agnes von Lilien)</persName>
                 <persName type="sort">Julius (Agnes von Lilien)</persName>
                 <gender value="M"/>
@@ -2362,7 +2415,7 @@
                 <note type="bio">Fiktive Figur in <title>Agnes von Lilien</title>. Charismatischer
                     Freund von Agnes, er steht für Gefühl, Freiheit und politische Ambivalenz</note>
             </person>
-            <person xml:id="person-000026" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000026" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Nordheim (Agnes von Lilien)</persName>
                 <persName type="sort">Nordheim (Agnes von Lilien)</persName>
                 <gender value="M"/>
@@ -2378,7 +2431,7 @@
                     für Vernunft, Stabilität und gesellschaftliche Anerkennung steht. Späterer
                     Ehemann von Agnes</note>
             </person>
-            <person xml:id="person-000027" when="2025-08-01" resp="wvh-schriften">
+            <person role="literary" xml:id="person-000027" when="2025-08-01" resp="wvh-schriften">
                 <persName type="main">Pfarrer von Hohenfels (Agnes von Lilien)</persName>
                 <persName type="sort">Pfarrer von Hohenfels</persName>
                 <gender value="M"/>
@@ -2579,6 +2632,7 @@
             <person xml:id="gnd-118672037">
                 <persName type="main">Dionysius, Halicarnassensis</persName>
                 <persName type="sort">Dionysius, Halicarnassensis</persName>
+                <persName type="variant">Dionysius von Halikarnass</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griech. Rhetor und Historiker</note>
                 <occupation ref="https://d-nb.info/gnd/4025098-2">Historiker</occupation>
@@ -2677,7 +2731,7 @@
                 <occupation ref="https://d-nb.info/gnd/4798807-1">Reiseschriftsteller</occupation>
                 <occupation ref="https://d-nb.info/gnd/4020214-8">Geograf</occupation>
             </person>
-            <person xml:id="gnd-118511181">
+            <person role="mythological" xml:id="gnd-118511181">
                 <persName type="main">Persephone</persName>
                 <persName type="sort">Persephone</persName>
                 <gender value="F">female</gender>
@@ -2716,7 +2770,7 @@
                     Städte</note>
                 <occupation ref="https://d-nb.info/gnd/4158016-3">Grammatiker</occupation>
             </person>
-            <person xml:id="gnd-118639560">
+            <person role="mythological" xml:id="gnd-118639560">
                 <persName type="main">Hermes</persName>
                 <persName type="sort">Hermes</persName>
                 <gender value="M">male</gender>
@@ -2725,9 +2779,10 @@
                     geflügelten Sandalen und dem Heroldstab (Kerykeion) dargestellt</note>
                 <occupation ref="https://d-nb.info/gnd/4021662-7">Gott</occupation>
             </person>
-            <person xml:id="gnd-118973878">
+            <person role="mythological" xml:id="gnd-118973878">
                 <persName type="main">Dioskuren</persName>
                 <persName type="sort">Dioskuren</persName>
+                <persName type="alternative">Castor und Pollux</persName>
                 <gender value="M">male</gender>
                 <note type="bio">nur als Motiv in der Kunst und Literatur, ansonsten die Götter
                     einzeln ansetzen</note>
@@ -2736,12 +2791,14 @@
             <person xml:id="gnd-118525859">
                 <persName type="main">Laertius, Diogenes</persName>
                 <persName type="sort">Laertius, Diogenes</persName>
+                <persName type="alternative">Diogenes Laertius</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Vitae philosophorum; Verfasser einer Philosophiegeschichte</note>
             </person>
             <person xml:id="gnd-118637622">
                 <persName type="main">Aischines, Orator</persName>
                 <persName type="sort">Aischines, Orator</persName>
+                <persName type="variant">Aeschines</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0389"/>
@@ -2756,8 +2813,9 @@
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
             </person>
             <person xml:id="gnd-115232710">
-                <persName type="main">Suida, Fiktive Gestalt</persName>
-                <persName type="sort">Suida, Fiktive Gestalt</persName>
+                <persName type="main">Suida</persName>
+                <persName type="sort">Suida</persName>
+                <persName type="variant">Suidas</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Wurde früher für den Verfasser eines byzantin. Lexikons gehalten,
                     tatsächlich handelt es sich um einen Werktitel.</note>
@@ -2788,6 +2846,7 @@
             <person xml:id="gnd-118597396">
                 <persName type="main">Quintilianus, Marcus Fabius</persName>
                 <persName type="sort">Quintilianus, Marcus Fabius</persName>
+                <persName type="variant">Quintilian</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="0035"/>
@@ -2825,45 +2884,47 @@
                 <occupation ref="https://d-nb.info/gnd/4003157-3">Arzt</occupation>
                 <occupation ref="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
             </person>
-            <person xml:id="gnd-118820656">
+            <person role="mythological" xml:id="gnd-118820656">
                 <persName type="main">Musen</persName>
                 <persName type="sort">Musen</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Schutzgöttinnen der Künste</note>
                 <occupation ref="https://d-nb.info/gnd/4021474-6">Göttin</occupation>
             </person>
-            <person xml:id="gnd-11903588X">
-                <persName type="main">Cheiron, Sagengestalt</persName>
-                <persName type="sort">Cheiron, Sagengestalt</persName>
+            <person role="mythological" xml:id="gnd-11903588X">
+                <persName type="main">Cheiron</persName>
+                <persName type="sort">Cheiron</persName>
+                <persName type="variant">Chiron</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Der weiseste und gütigste aller Zentauren. Lehrer vieler antiker
                     Helden, darunter Achilles, Jason und Asklepios. Er war für sein Wissen in
                     Heilkunst, Astronomie und Kriegskunst bekannt</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-118500864">
+            <person role="mythological" xml:id="gnd-118500864">
                 <persName type="main">Asklepios</persName>
                 <persName type="sort">Asklepios</persName>
+                <persName type="alternative">Aeskulap</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Griech. Gott d. Heilkunde</note>
                 <occupation ref="https://d-nb.info/gnd/4021662-7">Gott</occupation>
             </person>
-            <person xml:id="gnd-1102380962">
-                <persName type="main">Ixion (Mythologie)</persName>
-                <persName type="sort">Ixion (Mythologie)</persName>
+            <person role="mythological" xml:id="gnd-1102380962">
+                <persName type="main">Ixion</persName>
+                <persName type="sort">Ixion</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Sagenhafter König der Lapithen; von Zeus an ein glühendes Rad
                     gefesselt, da er sich der Gunst Heras rühmte</note>
             </person>
-            <person xml:id="gnd-1124166831">
-                <persName type="main">Pelias, Fiktive Gestalt</persName>
-                <persName type="sort">Pelias, Fiktive Gestalt</persName>
+            <person role="mythological" xml:id="gnd-1124166831">
+                <persName type="main">Pelias</persName>
+                <persName type="sort">Pelias</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Held der griech. Mythologie; Sohn des Poseidon und der Tyro, der
                     mit seinem Zwillingsbruder Neleus ausgesetzt, von einer Stute gesäugt und von
                     Hirten aufgezogen wurde</note>
             </person>
-            <person xml:id="gnd-118884786">
+            <person role="mythological" xml:id="gnd-118884786">
                 <persName type="main">Titanen</persName>
                 <persName type="sort">Titanen</persName>
                 <gender value="U">unknown</gender>
@@ -2872,29 +2933,30 @@
                     wurden aber von Zeus besiegt und in den Tartaros verbannt</note>
                 <occupation ref="https://d-nb.info/gnd/4021662-7">Gott</occupation>
             </person>
-            <person xml:id="gnd-11856840X">
-                <persName type="main">Kyrene, Nymphe</persName>
-                <persName type="sort">Kyrene, Nymphe</persName>
+            <person role="mythological" xml:id="gnd-11856840X">
+                <persName type="main">Kyrene</persName>
+                <persName type="sort">Kyrene</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Nymphe und Geliebte des Apollo, Mutter von Aristeus. Sie wurde zur
                     Namensgeberin der Stadt Kyrene in Nordafrika</note>
                 <occupation ref="https://d-nb.info/gnd/4232375-7">Nymphe</occupation>
             </person>
-            <person xml:id="gnd-1172448302">
-                <persName type="main">Koronis, Fiktive Gestalt</persName>
-                <persName type="sort">Koronis, Fiktive Gestalt</persName>
+            <person role="mythological" xml:id="gnd-1172448302">
+                <persName type="main">Koronis</persName>
+                <persName type="sort">Koronis</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Geliebte des Apoll und Mutter des Asklepios</note>
             </person>
-            <person xml:id="gnd-1331606268">
-                <persName type="main">Euadne, Fiktive Gestalt</persName>
-                <persName type="sort">Euadne, Fiktive Gestalt</persName>
+            <person role="mythological" xml:id="gnd-1331606268">
+                <persName type="main">Euadne</persName>
+                <persName type="sort">Euadne</persName>
+                <persName type="variant">Evadne</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Tochter des Iphis oder des Phylacus, galt als Beispiel für
                     Gattentreue, warf sich in den brennenden Scheiterhaufen ihres Gatten Kapaneus,
                     um mit ihm auch im Tode vereint zu sein</note>
             </person>
-            <person xml:id="gnd-118579878">
+            <person role="mythological" xml:id="gnd-118579878">
                 <persName type="main">Medea</persName>
                 <persName type="sort">Medea</persName>
                 <gender value="F">female</gender>
@@ -2919,8 +2981,8 @@
                 <occupation ref="https://d-nb.info/gnd/4025098-2">Historiker</occupation>
                 <occupation ref="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
             </person>
-            <person xml:id="person-000028" when="2025-08-01" resp="wvh-schriften">
-                <persName type="main">Penaten (Gottheiten)</persName>
+            <person role="mythological" xml:id="person-000028" when="2025-08-01" resp="wvh-schriften">
+                <persName type="main">Penaten</persName>
                 <persName type="sort">Penaten</persName>
                 <gender value="U">unknown</gender>
                 <birth>
@@ -2934,8 +2996,8 @@
                 <note type="bio">Hausgötter der römischen Religion, Schutzgötter des Haushalts und
                     der Vorräte</note>
             </person>
-            <person xml:id="person-000029" when="2025-08-01" resp="wvh-schriften">
-                <persName type="main">Poros (Gottheit)</persName>
+            <person role="mythological" xml:id="person-000029" when="2025-08-01" resp="wvh-schriften">
+                <persName type="main">Poros</persName>
                 <persName type="sort">Poros</persName>
                 <gender value="M"/>
                 <birth>
@@ -2949,8 +3011,8 @@
                 <note type="bio">Personifikation von Fülle und Gelegenheit in Platons
                         <title>Symposion</title>, wo er als Vater des Eros auftritt. </note>
             </person>
-            <person xml:id="person-000030" when="2025-08-01" resp="wvh-schriften">
-                <persName type="main">Penia (Gottheit)</persName>
+            <person role="mythological" xml:id="person-000030" when="2025-08-01" resp="wvh-schriften">
+                <persName type="main">Penia</persName>
                 <persName type="sort">Penia</persName>
                 <gender value="F"/>
                 <birth>
@@ -2964,9 +3026,9 @@
                 <note type="bio">Personifikation von Armut in Platons <title>Symposion</title>, wo
                     sie als Mutter des Eros auftritt</note>
             </person>
-            <person xml:id="person-000031" when="2025-08-01" resp="wvh-schriften">
-                <persName type="main">Bragur (Fiktive Figur)</persName>
-                <persName type="sort">Bragur (Fiktive Figur)</persName>
+            <person role="literary" xml:id="person-000031" when="2025-08-01" resp="wvh-schriften">
+                <persName type="main">Bragur</persName>
+                <persName type="sort">Bragur</persName>
                 <gender value="M"/>
                 <birth>
                     <date/>
@@ -2996,7 +3058,7 @@
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
             </person>
-            <person xml:id="gnd-119059738" when="2025-10-02" resp="wvh-schriften">
+            <person role="mythological" xml:id="gnd-119059738" when="2025-10-02" resp="wvh-schriften">
                 <persName type="main">Agamemnon</persName>
                 <persName type="sort">Agamemnon</persName>
                 <gender value="M">male</gender>
@@ -3004,15 +3066,16 @@
                     Griechen im Trojanischen Krieg</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-118803271">
+            <person role="mythological" xml:id="gnd-118803271">
                 <persName type="main">Patroklos</persName>
                 <persName type="sort">Patroklos</persName>
+                <persName type="variant">Patroklus</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Freund des Achilleus</note>
                 <occupation ref="https://d-nb.info/gnd/4140220-0">Literarische Gestalt</occupation>
                 <occupation ref="https://d-nb.info/gnd/4306746-3">Fiktive Gestalt</occupation>
             </person>
-            <person xml:id="gnd-119291002">
+            <person role="mythological" xml:id="gnd-119291002">
                 <persName type="main">Hektor</persName>
                 <persName type="sort">Hektor</persName>
                 <gender value="M">male</gender>
@@ -3020,22 +3083,24 @@
                     Hekabe</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-11952354X">
-                <persName type="main">Neptun, Gott</persName>
-                <persName type="sort">Neptun, Gott</persName>
+            <person role="mythological" xml:id="gnd-11952354X">
+                <persName type="main">Neptun</persName>
+                <persName type="sort">Neptun</persName>
                 <gender value="M">male</gender>
                 <note type="bio">röm. Meeresgott, Äquivalent zu Poseidon</note>
             </person>
-            <person xml:id="gnd-1019103213">
-                <persName type="main">Menelaos, Fiktive Gestalt</persName>
-                <persName type="sort">Menelaos, Fiktive Gestalt</persName>
+            <person role="mythological" xml:id="gnd-1019103213">
+                <persName type="main">Menelaos</persName>
+                <persName type="sort">Menelaos</persName>
+                <persName type="variant">Ménélas</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Held der griech. Mythologie; Sohn des Atreus u. der Aerope;
                     jüngerer Bruder des Agamemnon; Gemahl der Helena</note>
             </person>
-            <person xml:id="gnd-11871774X">
+            <person role="mythological" xml:id="gnd-11871774X">
                 <persName type="main">Glaukos</persName>
                 <persName type="sort">Glaukos</persName>
+                <persName type="variant">Glaukus</persName>
                 <gender value="M">male</gender>
                 <note type="bio">König der Lykier; Kämpfer im Trojanischen Krieg</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
@@ -3066,7 +3131,7 @@
                 <occupation ref="https://d-nb.info/gnd/4045790-4">Philosoph</occupation>
                 <occupation ref="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
             </person>
-            <person xml:id="gnd-118569651" when="2025-08-25" resp="wvh-schriften">
+            <person role="mythological" xml:id="gnd-118569651" when="2025-08-25" resp="wvh-schriften">
                 <persName type="main">Laokoon</persName>
                 <persName type="sort">Laokoon</persName>
                 <gender value="M">male</gender>
@@ -3135,6 +3200,7 @@
             <person xml:id="gnd-118518275">
                 <persName type="main">Caesar, Gaius Iulius</persName>
                 <persName type="sort">Caesar, Gaius Iulius</persName>
+                <persName type="variant">Cäsar</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0100"/>
@@ -3153,6 +3219,7 @@
             <person xml:id="gnd-118501828">
                 <persName type="main">Alexander III., Makedonien, König</persName>
                 <persName type="sort">Alexander III., Makedonien, König</persName>
+                <persName type="alternative">Alexander der Große</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0356"/>
@@ -3169,6 +3236,7 @@
             <person xml:id="gnd-118535749" when="2025-10-02" resp="wvh-schriften">
                 <persName type="main">Friedrich II., Preußen, König</persName>
                 <persName type="sort">Friedrich II., Preußen, König</persName>
+                <persName type="alternative">Friedrich der Große</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1712-01-24"/>
@@ -3186,14 +3254,14 @@
                 <occupation ref="https://d-nb.info/gnd/4032009-1">Komponist</occupation>
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
             </person>
-            <person xml:id="gnd-118503340" when="2025-10-02" resp="wvh-schriften">
+            <person role="mythological" xml:id="gnd-118503340" when="2025-10-02" resp="wvh-schriften">
                 <persName type="main">Antigone</persName>
                 <persName type="sort">Antigone</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Gestalt d. griech. Mythologie, Tochter d. Oedipus</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-118681923" when="2025-10-02" resp="wvh-schriften">
+            <person role="mythological" xml:id="gnd-118681923" when="2025-10-02" resp="wvh-schriften">
                 <persName type="main">Elektra</persName>
                 <persName type="sort">Elektra</persName>
                 <gender value="F">female</gender>
@@ -3201,32 +3269,35 @@
                     Agamemnon rächen will</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-1140878840">
-                <persName type="main">Eteokles, Fiktive Gestalt</persName>
-                <persName type="sort">Eteokles, Fiktive Gestalt</persName>
+            <person role="mythological" xml:id="gnd-1140878840">
+                <persName type="main">Eteokles</persName>
+                <persName type="sort">Eteokles</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Person der griechischen Mythologie: Sohn aus der inzestuösen Ehe
                     von Ödipus und Iokaste, Bruder des Polyneikes, der Antigone und der Ismene, und
                     Vater des Laodamas.</note>
             </person>
-            <person xml:id="gnd-1140878662">
-                <persName type="main">Polyneikes, Fiktive Gestalt</persName>
-                <persName type="sort">Polyneikes, Fiktive Gestalt</persName>
+            <person role="mythological" xml:id="gnd-1140878662">
+                <persName type="main">Polyneikes</persName>
+                <persName type="sort">Polyneikes</persName>
+                <persName type="variant">Polynices</persName>
                 <gender value="M">male</gender>
                 <note type="bio">In der Griechischen Mythologie der älteste Sohn des Ödipus und der
                     Iokaste oder der Euryganeia, der Tochter des Hyperphas. Seine Geschwister sind
                     Antigone, Ismene und Eteokles</note>
             </person>
-            <person xml:id="gnd-118977164">
+            <person role="mythological" xml:id="gnd-118977164">
                 <persName type="main">Deianeira</persName>
                 <persName type="sort">Deianeira</persName>
+                <persName type="variant">Dejanira</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Tochter des Oineus v. Kalydon, Gemahlin des Herakles</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
             </person>
-            <person xml:id="gnd-118589393" when="2025-10-02" resp="wvh-schriften">
+            <person role="mythological" xml:id="gnd-118589393" when="2025-10-02" resp="wvh-schriften">
                 <persName type="main">Ödipus</persName>
                 <persName type="sort">Ödipus</persName>
+                <persName type="variant">Oedipus</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Gestalt d. griech. Mythologie, die unwissentlich seinen Vater
                     tötete und seine Mutter heiratete</note>
@@ -3335,6 +3406,7 @@
             <person xml:id="gnd-118816829">
                 <persName type="main">Ludwig XIV., Frankreich, König</persName>
                 <persName type="sort">Ludwig XIV., Frankreich, König</persName>
+                <persName type="variant">Ludwig 14.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1638-09-05"/>
@@ -3475,6 +3547,7 @@
             <person xml:id="gnd-140255842">
                 <persName type="main">Duval, Jean-Baptiste</persName>
                 <persName type="sort">Duval, Jean-Baptiste</persName>
+                <persName type="variant">Du Val, Jean Baptiste</persName>
                 <gender value="M">male</gender>
                 <death>
                     <date when="1632"/>
@@ -3498,6 +3571,8 @@
             <person xml:id="gnd-118718290" when="2025-11-25" resp="wvh-schriften">
                 <persName type="main">Goujon, Jean</persName>
                 <persName type="sort">Goujon, Jean</persName>
+                <persName type="variant">Goujeon, Jean</persName>
+                <persName type="variant">Gougeon, Jean</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1510"/>
@@ -3566,6 +3641,7 @@
             <person xml:id="gnd-128752505">
                 <persName type="main">Franqueville, Pierre</persName>
                 <persName type="sort">Franqueville, Pierre</persName>
+                <persName type="variant">Francheville, Pierre</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1548"/>
@@ -3595,6 +3671,7 @@
             <person xml:id="gnd-118720880">
                 <persName type="main">Karl IX., Frankreich, König</persName>
                 <persName type="sort">Karl IX., Frankreich, König</persName>
+                <persName type="variant">Carl 9.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1550"/>
@@ -3608,6 +3685,7 @@
             <person xml:id="gnd-118675958" when="2025-11-25" resp="wvh-schriften">
                 <persName type="main">Chlodwig I., Fränkisches Reich, König</persName>
                 <persName type="sort">Chlodwig I., Fränkisches Reich, König</persName>
+                <persName type="variant">Chlodovig</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="0466"/>
@@ -3636,6 +3714,8 @@
             <person xml:id="gnd-118560557">
                 <persName type="main">Katharina, Frankreich, Königin</persName>
                 <persName type="sort">Katharina, Frankreich, Königin</persName>
+                <persName type="alternative">Medici, Katharina von</persName>
+                <persName type="variant">Katharine von Medici</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1519-04-13"/>
@@ -3672,6 +3752,7 @@
             <person xml:id="gnd-122729129">
                 <persName type="main">Lewon V., Kleinarmenien, Königreich, König</persName>
                 <persName type="sort">Lewon V., Kleinarmenien, Königreich, König</persName>
+                <persName type="alternative">Lusignan, Leon von</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1342"/>
@@ -3684,6 +3765,7 @@
             <person xml:id="gnd-118719238">
                 <persName type="main">Bertrand, Molina, Herzog</persName>
                 <persName type="sort">Bertrand, Molina, Herzog</persName>
+                <persName type="alternative">Guesclin, Bertrand du</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1320"/>
@@ -3730,6 +3812,8 @@
             <person xml:id="gnd-118729411">
                 <persName type="main">Ludwig IX., Frankreich, König</persName>
                 <persName type="sort">Ludwig IX., Frankreich, König</persName>
+                <persName type="alternative">Ludwig der Heilige</persName>
+                <persName type="variant">Ludwig 9.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1214-04-25"/>
@@ -3759,6 +3843,7 @@
             <person xml:id="gnd-118742175">
                 <persName type="main">Philipp IV., Frankreich, König</persName>
                 <persName type="sort">Philipp IV., Frankreich, König</persName>
+                <persName type="alternative">Philipp der Schöne</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1268"/>
@@ -3773,6 +3858,7 @@
             <person xml:id="gnd-118791850">
                 <persName type="main">Philipp III., Frankreich, König</persName>
                 <persName type="sort">Philipp III., Frankreich, König</persName>
+                <persName type="alternative">Philipp der Kühne</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1245-04-03"/>
@@ -3801,6 +3887,7 @@
             <person xml:id="gnd-118789066">
                 <persName type="main">Robert I., Neapel, König</persName>
                 <persName type="sort">Robert I., Neapel, König</persName>
+                <persName type="alternative">Robert der Weise</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1278"/>
@@ -3824,6 +3911,8 @@
             <person xml:id="gnd-118720864">
                 <persName type="main">Karl VI., Frankreich, König</persName>
                 <persName type="sort">Karl VI., Frankreich, König</persName>
+                <persName type="variant">Carl 6.</persName>
+                <persName type="variant">Karl 6.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1368-12-03"/>
@@ -3839,6 +3928,7 @@
             <person xml:id="gnd-100736416">
                 <persName type="main">Karl VII., Frankreich, König</persName>
                 <persName type="sort">Karl VII., Frankreich, König</persName>
+                <persName type="variant">Carl 7.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1403-02-02"/>
@@ -3854,6 +3944,7 @@
             <person xml:id="gnd-118574930">
                 <persName type="main">Ludwig XI., Frankreich, König</persName>
                 <persName type="sort">Ludwig XI., Frankreich, König</persName>
+                <persName type="variant">Ludwig 11.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1423-07-03"/>
@@ -3867,6 +3958,7 @@
             <person xml:id="gnd-120193795">
                 <persName type="main">Johann II., Frankreich, König</persName>
                 <persName type="sort">Johann II., Frankreich, König</persName>
+                <persName type="alternative">Johann der Gute</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1319-04-26"/>
@@ -3879,6 +3971,7 @@
             <person xml:id="gnd-118780735">
                 <persName type="main">Ludwig XII., Frankreich, König</persName>
                 <persName type="sort">Ludwig XII., Frankreich, König</persName>
+                <persName type="variant">Ludwig 12.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1462-06-27"/>
@@ -3894,6 +3987,7 @@
             <person xml:id="gnd-133638502">
                 <persName type="main">Valentine, Orléans, Herzogin</persName>
                 <persName type="sort">Valentine, Orléans, Herzogin</persName>
+                <persName type="variant">Valentina von Mailand</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1366"/>
@@ -3931,6 +4025,7 @@
             <person xml:id="gnd-117044237" when="2026-07-05" resp="tei">
                 <persName type="main">Milin, Aubin Louis</persName>
                 <persName type="sort">Milin, Aubin Louis</persName>
+                <persName type="variant">Millin, Aubin Louis</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1759-07-19"/>
@@ -3952,6 +4047,7 @@
             <person xml:id="gnd-118639838">
                 <persName type="main">Isabeau, Frankreich, Königin</persName>
                 <persName type="sort">Isabeau, Frankreich, Königin</persName>
+                <persName type="alternative">Isabelle von Baiern</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1370"/>
@@ -3968,6 +4064,7 @@
             <person xml:id="gnd-133656918">
                 <persName type="main">Juste, Jean</persName>
                 <persName type="sort">Juste, Jean</persName>
+                <persName type="variant">Jüste, Jean</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1483"/>
@@ -4012,6 +4109,7 @@
             <person xml:id="gnd-118534947">
                 <persName type="main">Franz I., Frankreich, König</persName>
                 <persName type="sort">Franz I., Frankreich, König</persName>
+                <persName type="variant">Franz 1.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1494-09-12"/>
@@ -4027,6 +4125,7 @@
             <person xml:id="gnd-118597787">
                 <persName type="main">Raffael</persName>
                 <persName type="sort">Raffael</persName>
+                <persName type="variant">Raphael</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1483-04-06"/>
@@ -4043,6 +4142,7 @@
             <person xml:id="gnd-118671413">
                 <persName type="main">L'Orme, Philibert de</persName>
                 <persName type="sort">L'Orme, Philibert de</persName>
+                <persName type="variant">Lorme, Philibert de</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1514"/>
@@ -4059,6 +4159,7 @@
             <person xml:id="gnd-118548166">
                 <persName type="main">Heinrich II., Frankreich, König</persName>
                 <persName type="sort">Heinrich II., Frankreich, König</persName>
+                <persName type="variant">Heinrich 2.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1519-03-31"/>
@@ -4134,6 +4235,7 @@
             <person xml:id="gnd-118548174">
                 <persName type="main">Heinrich IV., Frankreich, König</persName>
                 <persName type="sort">Heinrich IV., Frankreich, König</persName>
+                <persName type="variant">Heinrich 4.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1553-12-13"/>
@@ -4148,6 +4250,7 @@
             <person xml:id="gnd-118577778">
                 <persName type="main">Maria, Frankreich, Königin</persName>
                 <persName type="sort">Maria, Frankreich, Königin</persName>
+                <persName type="alternative">Medici, Maria von</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1575-04-26"/>
@@ -4162,6 +4265,7 @@
             <person xml:id="gnd-11872942X">
                 <persName type="main">Ludwig XIII., Frankreich, König</persName>
                 <persName type="sort">Ludwig XIII., Frankreich, König</persName>
+                <persName type="variant">Ludwig 13.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1601-09-27"/>
@@ -4178,6 +4282,7 @@
             <person xml:id="gnd-118678477">
                 <persName type="main">Giambologna</persName>
                 <persName type="sort">Giambologna</persName>
+                <persName type="alternative">Bologna, Johann von</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1529"/>
@@ -4211,6 +4316,7 @@
             <person xml:id="gnd-118773720">
                 <persName type="main">Heinrich III., Frankreich, König</persName>
                 <persName type="sort">Heinrich III., Frankreich, König</persName>
+                <persName type="variant">Heinrich 3.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1551-09-19"/>
@@ -4226,6 +4332,7 @@
             <person xml:id="gnd-119077647">
                 <persName type="main">Franz II., Frankreich, König</persName>
                 <persName type="sort">Franz II., Frankreich, König</persName>
+                <persName type="variant">Franz 2.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1544-01-19"/>
@@ -4281,6 +4388,7 @@
             <person xml:id="gnd-118521721">
                 <persName type="main">Commynes, Philippe de</persName>
                 <persName type="sort">Commynes, Philippe de</persName>
+                <persName type="variant">Commines, Philipp von</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1447"/>
@@ -4295,6 +4403,7 @@
             <person xml:id="gnd-119020688">
                 <persName type="main">Anna, Frankreich, Königin</persName>
                 <persName type="sort">Anna, Frankreich, Königin</persName>
+                <persName type="alternative">Anna von Bretagne</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1477"/>
@@ -4435,6 +4544,7 @@
             <person xml:id="gnd-131241559">
                 <persName type="main">Raucourt, Mademoiselle</persName>
                 <persName type="sort">Raucourt, Mademoiselle</persName>
+                <persName type="variant">Raucour</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="1756-03-03"/>
@@ -4480,9 +4590,10 @@
                 <occupation ref="https://d-nb.info/gnd/4153179-6">Schauspielerin</occupation>
                 <occupation ref="https://d-nb.info/gnd/4153179-6">Schauspielerin</occupation>
             </person>
-            <person xml:id="gnd-118983504">
+            <person role="mythological" xml:id="gnd-118983504">
                 <persName type="main">Klytämnestra</persName>
                 <persName type="sort">Klytämnestra</persName>
+                <persName type="variant">Clytemnestra</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Gestalt der griech. Mythologie</note>
                 <occupation ref="https://d-nb.info/gnd/4221861-5">Sagengestalt</occupation>
@@ -4559,6 +4670,7 @@
                 <persName type="main">Jean-Baptiste Fauchard</persName>
                 <persName type="sort">Jean-Baptiste Fauchard</persName>
                 <persName type="sort">Grandmesnil</persName>
+                <persName type="alternative">Grandmesnil</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1737-03-19"/>
@@ -4588,6 +4700,7 @@
             <person xml:id="gnd-141671300">
                 <persName type="main">Guymond de la Touche, Claude</persName>
                 <persName type="sort">Guymond de la Touche, Claude</persName>
+                <persName type="variant">Delatouche</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1723"/>
@@ -4708,6 +4821,7 @@
             <person xml:id="gnd-116890703">
                 <persName type="main">Le Kain, Henri Louis</persName>
                 <persName type="sort">Le Kain, Henri Louis</persName>
+                <persName type="variant">Lekain, Henri Louis</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1728-03-31"/>
@@ -4798,6 +4912,7 @@
             <person xml:id="gnd-118542257">
                 <persName type="main">Grimm, Jacob</persName>
                 <persName type="sort">Grimm, Jacob</persName>
+                <persName type="variant">Grimm, Jakob</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1785-01-04"/>
@@ -5196,7 +5311,7 @@
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                 <occupation ref="https://d-nb.info/gnd/4041421-8">Naturwissenschaften</occupation>
             </person>
-            <person xml:id="gnd-129940518">
+            <person role="literary" xml:id="gnd-129940518">
                 <persName type="main">Pansa, Sancho</persName>
                 <persName type="sort">Pansa, Sancho</persName>
                 <gender value="M">male</gender>
@@ -5204,9 +5319,10 @@
                 <occupation ref="https://d-nb.info/gnd/4140220-0">Literarische Gestalt</occupation>
                 <occupation ref="https://d-nb.info/gnd/4306746-3">Fiktive Gestalt</occupation>
             </person>
-            <person xml:id="gnd-118680315">
-                <persName type="main">Don Quijote, Fiktive Gestalt</persName>
-                <persName type="sort">Don Quijote, Fiktive Gestalt</persName>
+            <person role="literary" xml:id="gnd-118680315">
+                <persName type="main">Don Quijote</persName>
+                <persName type="sort">Don Quijote</persName>
+                <persName type="variant">Don Quixote</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Don Quijote ist eine fiktive Gestalt, die im 17. Jahrhundert von
                     Miguel de Cervantes erfunden wurde</note>
@@ -5286,6 +5402,7 @@
             <person xml:id="gnd-130259438">
                 <persName type="main">Marca, Pierre de</persName>
                 <persName type="sort">Marca, Pierre de</persName>
+                <persName type="variant">Marca, Petrus de</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1594"/>
@@ -5435,6 +5552,7 @@
             <person xml:id="gnd-118595636">
                 <persName type="main">Pompeius Magnus, Gnaeus</persName>
                 <persName type="sort">Pompeius Magnus, Gnaeus</persName>
+                <persName type="variant">Pompejus</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0106"/>
@@ -5478,12 +5596,14 @@
             <person xml:id="gnd-11914879X">
                 <persName type="main">Guifré I., Barcelona, Graf</persName>
                 <persName type="sort">Guifré I., Barcelona, Graf</persName>
+                <persName type="alternative">Wifred</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Katalan. Graf</note>
             </person>
             <person xml:id="person-000001" resp="wvh-schriften">
                 <persName type="main">Juan Guarín</persName>
                 <persName type="sort">Juan Guarín</persName>
+                <persName type="variant">Johann Guarin</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date/>
@@ -5514,7 +5634,7 @@
                     Montserrat wird sie als „besessen“ beschrieben. Der Graf bringt sie nach
                     Montserrat, um zu versuchen, sie zu heilen.</note>
             </person>
-            <person xml:id="gnd-118649418">
+            <person role="biblical" xml:id="gnd-118649418">
                 <persName type="main">Anna, Heilige</persName>
                 <persName type="sort">Anna, Heilige</persName>
                 <gender value="F">female</gender>
@@ -5525,6 +5645,7 @@
             <person xml:id="gnd-118508911">
                 <persName type="main">Benedikt, Montecassino, Abt, Heiliger</persName>
                 <persName type="sort">Benedikt, Montecassino, Abt, Heiliger</persName>
+                <persName type="variant">Benedictus</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="0480"/>
@@ -5552,6 +5673,7 @@
             <person xml:id="gnd-118578286">
                 <persName type="main">Martin V., Papst</persName>
                 <persName type="sort">Martin V., Papst</persName>
+                <persName type="variant">Martin 5.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1368"/>
@@ -5583,6 +5705,7 @@
             <person xml:id="gnd-118508881">
                 <persName type="main">Benedikt XIII., Gegenpapst, Papst</persName>
                 <persName type="sort">Benedikt XIII., Gegenpapst, Papst</persName>
+                <persName type="variant">Benedict 13.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1343"/>
@@ -5599,6 +5722,7 @@
             <person xml:id="gnd-118712152">
                 <persName type="main">Jiménez de Cisneros, Francisco</persName>
                 <persName type="sort">Jiménez de Cisneros, Francisco</persName>
+                <persName type="alternative">Ximenes, Francisco</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1436"/>
@@ -5629,6 +5753,7 @@
             <person xml:id="gnd-123671019" when="2026-07-20" resp="tei">
                 <persName type="main">Jordán, Esteban</persName>
                 <persName type="sort">Jordán, Esteban</persName>
+                <persName type="variant">Jordan, Stephan</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1534"/>
@@ -5642,6 +5767,7 @@
             <person xml:id="gnd-118593846">
                 <persName type="main">Philipp III., Spanien, König</persName>
                 <persName type="sort">Philipp III., Spanien, König</persName>
+                <persName type="variant">Philipp 3.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1578-04-14"/>
@@ -5656,6 +5782,7 @@
             <person xml:id="gnd-118713299">
                 <persName type="main">Juan, de Austria</persName>
                 <persName type="sort">Juan, de Austria</persName>
+                <persName type="alternative">Johann von Oesterreich</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1547-02-24"/>
@@ -5675,6 +5802,7 @@
             <person xml:id="gnd-118560093">
                 <persName type="main">Karl V., Heiliges Römisches Reich, Kaiser</persName>
                 <persName type="sort">Karl V., Heiliges Römisches Reich, Kaiser</persName>
+                <persName type="variant">Karl 5.</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1500-02-24"/>
@@ -5706,6 +5834,7 @@
             <person xml:id="gnd-118869329">
                 <persName type="main">Hamilkar Barkas</persName>
                 <persName type="sort">Hamilkar Barkas</persName>
+                <persName type="variant">Hamilcar</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0290"/>
@@ -5720,6 +5849,7 @@
             <person xml:id="gnd-122475127">
                 <persName type="main">Scholastika, Heilige</persName>
                 <persName type="sort">Scholastika, Heilige</persName>
+                <persName type="variant">Scholastica</persName>
                 <gender value="F">female</gender>
                 <birth>
                     <date when="0480"/>
@@ -5730,21 +5860,22 @@
                 <note type="bio"/>
                 <occupation ref="https://d-nb.info/gnd/4117606-6">Heilige</occupation>
             </person>
-            <person xml:id="gnd-118577840">
-                <persName type="main">Maria Magdalena, Heilige, Biblische Person</persName>
-                <persName type="sort">Maria Magdalena, Heilige, Biblische Person</persName>
+            <person role="biblical" xml:id="gnd-118577840">
+                <persName type="main">Maria Magdalena, Heilige</persName>
+                <persName type="sort">Maria Magdalena, Heilige</persName>
                 <gender value="F">female</gender>
                 <note type="bio">Jüngerin Jesu; Heilige</note>
             </person>
-            <person xml:id="gnd-118640909">
-                <persName type="main">Maria, von Nazaret, Biblische Person</persName>
-                <persName type="sort">Maria, von Nazaret, Biblische Person</persName>
+            <person role="biblical" xml:id="gnd-118640909">
+                <persName type="main">Maria, von Nazaret</persName>
+                <persName type="sort">Maria, von Nazaret</persName>
                 <gender value="F">female</gender>
                 <note type="bio"/>
             </person>
             <person xml:id="gnd-118805452">
                 <persName type="main">Virués, Cristóbal de</persName>
                 <persName type="sort">Virués, Cristóbal de</persName>
+                <persName type="variant">Virues, Christoval</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1550"/>
@@ -5762,6 +5893,7 @@
             <person xml:id="gnd-11864260X">
                 <persName type="main">Sulla, Lucius Cornelius</persName>
                 <persName type="sort">Sulla, Lucius Cornelius</persName>
+                <persName type="variant">Sylla</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0138"/>
@@ -5782,6 +5914,7 @@
             <person xml:id="gnd-118501739">
                 <persName type="main">Alkibiades</persName>
                 <persName type="sort">Alkibiades</persName>
+                <persName type="variant">Alcibiades</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0450"/>
@@ -5796,6 +5929,7 @@
             <person xml:id="gnd-11874707X" when="2026-07-22" resp="tei">
                 <persName type="main">Kimon</persName>
                 <persName type="sort">Kimon</persName>
+                <persName type="variant">Cimon</persName>
                 <gender value="M">male</gender>
                 <note type="bio">ein athenischer Feldherr und Staatsmann aus der Zeit der
                     griechisch-persischen Kriege. Als Sohn des Miltiades führte er die athenische
@@ -5844,6 +5978,7 @@
             <person xml:id="gnd-118594087">
                 <persName type="main">Phokion</persName>
                 <persName type="sort">Phokion</persName>
+                <persName type="variant">Phocion</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="-0402"/>
@@ -6006,6 +6141,7 @@
             <person xml:id="gnd-118958461">
                 <persName type="main">Eckhart, Johann Georg von</persName>
                 <persName type="sort">Eckhart, Johann Georg von</persName>
+                <persName type="alternative">Eccard, Johann Georg von</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1664-09-07"/>
@@ -6020,6 +6156,7 @@
             <person xml:id="gnd-118657119">
                 <persName type="main">Barbaro, Ermolao</persName>
                 <persName type="sort">Barbaro, Ermolao</persName>
+                <persName type="variant">Barbarus, Hermolaus</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1454-05-21"/>
@@ -6033,9 +6170,10 @@
                 <occupation ref="https://d-nb.info/gnd/118657119">Humanist</occupation>
                 <occupation ref="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
             </person>
-            <person xml:id="gnd-118641328">
-                <persName type="main">Noah, biblische Person</persName>
+            <person role="biblical" xml:id="gnd-118641328">
+                <persName type="main">Noah</persName>
                 <persName type="sort">Noah</persName>
+                <persName type="variant">Noe</persName>
                 <gender value="M">male</gender>
                 <note type="bio">Biblische Gestalt des Alten Testaments. Nach der Genesis der fromme
                     und gerechte Mann, der auf Gottes Geheiß die Arche baute und mit seiner Familie
@@ -6045,6 +6183,7 @@
             <person xml:id="person-000034">
                 <persName type="main">Sancho VI., König von Navarra</persName>
                 <persName type="sort">Sancho VI., Navarra, König</persName>
+                <persName type="alternative">Sancho der Weise</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1133"/>
@@ -6061,6 +6200,8 @@
             <person xml:id="gnd-118648101">
                 <persName type="main">Alfonso VIII., König von Kastilien</persName>
                 <persName type="sort">Alfonso VIII., Kastilien, König</persName>
+                <persName type="alternative">Alphons der Edle</persName>
+                <persName type="variant">Alphons</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1155-11-11"/>
@@ -6076,6 +6217,7 @@
             <person xml:id="gnd-132735369">
                 <persName type="main">Pacheco, Juan</persName>
                 <persName type="sort">Pacheco, Juan</persName>
+                <persName type="alternative">Villena, Marqués de</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1419"/>
@@ -6093,6 +6235,7 @@
             <person xml:id="person-000035">
                 <persName type="main">Urbina, Ramón María de</persName>
                 <persName type="sort">Urbina, Ramón María de</persName>
+                <persName type="alternative">Alameda, Marqués de</persName>
                 <gender value="M">male</gender>
                 <birth>
                     <date when="1751-09-02"/>
